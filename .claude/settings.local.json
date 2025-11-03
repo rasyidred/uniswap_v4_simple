@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:docs.uniswap.org)",
+      "WebFetch(domain:docs.uniswap.org)",
+      "Bash(dart pub:*)",
+      "Bash(dart doc:*)",
+      "Bash(dart run:*)",
+      "Bash(dart:*)",
+      "Bash(find:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
